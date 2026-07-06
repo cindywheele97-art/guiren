@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "created_at": "2026-02-26T03:48:22.175827",
+    "version": "1.0.0",
+    "description": "七四命理分析 Capsule 结构定义"
+  },
+  "capsule_template": {
+    "type": "Capsule",
+    "schema_version": "1.5.0",
+    "id": "capsule_<timestamp>_<unique_id>",
+    "trigger": [
+      "用户问题类型",
+      "星盘特征"
+    ],
+    "gene": "sha256:<gene_id>",
+    "summary": "案例简述",
+    "confidence": 0.0,
+    "blast_radius": {
+      "files": 1,
+      "lines": 0
+    },
+    "outcome": {
+      "status": "success",
+      "score": 0.0
+    },
+    "analysis_result": {
+      "chart_type": "七政四余/紫微斗数",
+      "birth_info": {
+        "year": 0,
+        "month": 0,
+        "day": 0,
+        "hour": 0,
+        "location": ""
+      },
+      "key_findings": [],
+      "recommendations": []
+    },
+    "success_streak": 1,
+    "env_fingerprint": {}
+  },
+  "example_capsules": []
+}

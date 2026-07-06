@@ -1,0 +1,814 @@
+{
+  "metadata": {
+    "created_at": "2026-02-26T03:48:22.174812",
+    "version": "1.0.0"
+  },
+  "topic_index": {
+    "七政四余/基础概念": {
+      "main_category": "七政四余",
+      "topic": "基础概念",
+      "items": [
+        "12 宫",
+        "天干地支",
+        "阴阳五行"
+      ]
+    },
+    "七政四余/星体系统/七政": {
+      "main_category": "七政四余",
+      "topic": "星体系统",
+      "subtopic": "七政",
+      "items": [
+        "太阳",
+        "月亮",
+        "金星",
+        "木星",
+        "水星",
+        "火星",
+        "土星"
+      ]
+    },
+    "七政四余/星体系统/四余": {
+      "main_category": "七政四余",
+      "topic": "星体系统",
+      "subtopic": "四余",
+      "items": [
+        "紫炁",
+        "月孛",
+        "罗睺",
+        "计都"
+      ]
+    },
+    "七政四余/神煞系统": {
+      "main_category": "七政四余",
+      "topic": "神煞系统",
+      "items": [
+        "天星",
+        "地煞",
+        "年神",
+        "月神"
+      ]
+    },
+    "七政四余/星宿系统": {
+      "main_category": "七政四余",
+      "topic": "星宿系统",
+      "items": [
+        "28 星宿",
+        "12 次"
+      ]
+    },
+    "七政四余/高级技法/天官八法": {
+      "main_category": "七政四余",
+      "topic": "高级技法",
+      "subtopic": "天官八法",
+      "items": [
+        "甲局",
+        "乙局",
+        "丙局",
+        "丁局",
+        "戊局",
+        "己局",
+        "庚局",
+        "辛局",
+        "壬局",
+        "癸局"
+      ]
+    },
+    "七政四余/高级技法/天地盘": {
+      "main_category": "七政四余",
+      "topic": "高级技法",
+      "subtopic": "天地盘",
+      "items": [
+        "天盘",
+        "地盘",
+        "人盘"
+      ]
+    },
+    "七政四余/高级技法/虚实登籍论": {
+      "main_category": "七政四余",
+      "topic": "高级技法",
+      "subtopic": "虚实登籍论",
+      "items": []
+    },
+    "七政四余/高级技法/解盘方法": {
+      "main_category": "七政四余",
+      "topic": "高级技法",
+      "subtopic": "解盘方法",
+      "items": [
+        "本命解盘",
+        "流年解盘",
+        "大限解盘"
+      ]
+    },
+    "七政四余/应用专题/大限": {
+      "main_category": "七政四余",
+      "topic": "应用专题",
+      "subtopic": "大限",
+      "items": [
+        "大限推演",
+        "大限应期"
+      ]
+    },
+    "七政四余/应用专题/流年": {
+      "main_category": "七政四余",
+      "topic": "应用专题",
+      "subtopic": "流年",
+      "items": [
+        "流年推演",
+        "流年应期"
+      ]
+    },
+    "七政四余/应用专题/情感": {
+      "main_category": "七政四余",
+      "topic": "应用专题",
+      "subtopic": "情感",
+      "items": [
+        "婚姻",
+        "恋爱",
+        "子女"
+      ]
+    },
+    "七政四余/应用专题/健康": {
+      "main_category": "七政四余",
+      "topic": "应用专题",
+      "subtopic": "健康",
+      "items": [
+        "疾病判断",
+        "健康运势"
+      ]
+    },
+    "七政四余/应用专题/合盘": {
+      "main_category": "七政四余",
+      "topic": "应用专题",
+      "subtopic": "合盘",
+      "items": [
+        "夫妻合盘",
+        "合作合盘"
+      ]
+    },
+    "紫微斗数/基础概念": {
+      "main_category": "紫微斗数",
+      "topic": "基础概念",
+      "items": [
+        "12 宫",
+        "天干地支",
+        "阴阳五行",
+        "排盘方法"
+      ]
+    },
+    "紫微斗数/星体系统/主星": {
+      "main_category": "紫微斗数",
+      "topic": "星体系统",
+      "subtopic": "主星",
+      "items": [
+        "紫微",
+        "天机",
+        "太阳",
+        "武曲",
+        "天同",
+        "廉贞",
+        "天府",
+        "太阴",
+        "贪狼",
+        "巨门",
+        "天相",
+        "天梁",
+        "七杀",
+        "破军"
+      ]
+    },
+    "紫微斗数/星体系统/辅星": {
+      "main_category": "紫微斗数",
+      "topic": "星体系统",
+      "subtopic": "辅星",
+      "items": [
+        "左辅",
+        "右弼",
+        "天魁",
+        "天钺",
+        "文昌",
+        "文曲",
+        "天马"
+      ]
+    },
+    "紫微斗数/星体系统/煞星": {
+      "main_category": "紫微斗数",
+      "topic": "星体系统",
+      "subtopic": "煞星",
+      "items": [
+        "擎羊",
+        "陀罗",
+        "火星",
+        "铃星",
+        "地空",
+        "地劫"
+      ]
+    },
+    "紫微斗数/星体系统/杂曜": {
+      "main_category": "紫微斗数",
+      "topic": "星体系统",
+      "subtopic": "杂曜",
+      "items": [
+        "禄存",
+        "桃花星",
+        "修道星",
+        "空星",
+        "贵人星",
+        "鬼神星"
+      ]
+    },
+    "紫微斗数/四化系统/天干四化": {
+      "main_category": "紫微斗数",
+      "topic": "四化系统",
+      "subtopic": "天干四化",
+      "items": [
+        "化禄",
+        "化权",
+        "化科",
+        "化忌"
+      ]
+    },
+    "紫微斗数/四化系统/四化成象": {
+      "main_category": "紫微斗数",
+      "topic": "四化系统",
+      "subtopic": "四化成象",
+      "items": []
+    },
+    "紫微斗数/四化系统/四化法则": {
+      "main_category": "紫微斗数",
+      "topic": "四化系统",
+      "subtopic": "四化法则",
+      "items": []
+    },
+    "紫微斗数/四化系统/飞宫法则": {
+      "main_category": "紫微斗数",
+      "topic": "四化系统",
+      "subtopic": "飞宫法则",
+      "items": []
+    },
+    "紫微斗数/高级技法/河洛理数": {
+      "main_category": "紫微斗数",
+      "topic": "高级技法",
+      "subtopic": "河洛理数",
+      "items": [
+        "河图",
+        "洛书"
+      ]
+    },
+    "紫微斗数/高级技法/斗数棋盘": {
+      "main_category": "紫微斗数",
+      "topic": "高级技法",
+      "subtopic": "斗数棋盘",
+      "items": [
+        "紫微盘",
+        "紫破盘",
+        "紫府盘",
+        "紫贪盘",
+        "紫相盘",
+        "紫杀盘"
+      ]
+    },
+    "紫微斗数/高级技法/主星搭配": {
+      "main_category": "紫微斗数",
+      "topic": "高级技法",
+      "subtopic": "主星搭配",
+      "items": [
+        "紫武廉",
+        "杀破狼",
+        "府相",
+        "巨机同梁"
+      ]
+    },
+    "紫微斗数/应用专题/感情": {
+      "main_category": "紫微斗数",
+      "topic": "应用专题",
+      "subtopic": "感情",
+      "items": [
+        "婚恋喜好",
+        "婚恋选择",
+        "合盘",
+        "虐恋",
+        "多角恋"
+      ]
+    },
+    "紫微斗数/应用专题/财富": {
+      "main_category": "紫微斗数",
+      "topic": "应用专题",
+      "subtopic": "财富",
+      "items": [
+        "财富层次",
+        "求财策略",
+        "投资",
+        "合伙"
+      ]
+    },
+    "紫微斗数/应用专题/事业": {
+      "main_category": "紫微斗数",
+      "topic": "应用专题",
+      "subtopic": "事业",
+      "items": [
+        "职业类型",
+        "行运事业",
+        "上下级关系"
+      ]
+    },
+    "紫微斗数/应用专题/学习": {
+      "main_category": "紫微斗数",
+      "topic": "应用专题",
+      "subtopic": "学习",
+      "items": [
+        "表达习惯",
+        "学习习惯",
+        "考试运",
+        "专业选择"
+      ]
+    },
+    "紫微斗数/应用专题/健康": {
+      "main_category": "紫微斗数",
+      "topic": "应用专题",
+      "subtopic": "健康",
+      "items": [
+        "个人健康",
+        "亲属健康",
+        "造人择时"
+      ]
+    }
+  },
+  "lesson_index": {
+    "七政四余/第5课 金星 火星.docx": {
+      "title": "第5课 金星 火星",
+      "category": "七政四余",
+      "content_length": 7865,
+      "has_full_content": true
+    },
+    "七政四余/第12课 神煞（1）.docx": {
+      "title": "第12课 神煞（1）",
+      "category": "七政四余",
+      "content_length": 5791,
+      "has_full_content": true
+    },
+    "七政四余/第22课 解盘方法（1）.docx": {
+      "title": "第22课 解盘方法（1）",
+      "category": "七政四余",
+      "content_length": 7802,
+      "has_full_content": true
+    },
+    "七政四余/第24课 解盘方法3 论命总解.docx": {
+      "title": "第24课 解盘方法3 论命总解",
+      "category": "七政四余",
+      "content_length": 6167,
+      "has_full_content": true
+    },
+    "七政四余/第10课 四时论 木火土.docx": {
+      "title": "第10课 四时论 木火土",
+      "category": "七政四余",
+      "content_length": 8892,
+      "has_full_content": true
+    },
+    "七政四余/第40课 加课.docx": {
+      "title": "第40课 加课",
+      "category": "七政四余",
+      "content_length": 2800,
+      "has_full_content": true
+    },
+    "七政四余/第37课 合盘（2）.docx": {
+      "title": "第37课 合盘（2）",
+      "category": "七政四余",
+      "content_length": 6306,
+      "has_full_content": true
+    },
+    "七政四余/第15课 天官八法.docx": {
+      "title": "第15课 天官八法",
+      "category": "七政四余",
+      "content_length": 10266,
+      "has_full_content": true
+    },
+    "七政四余/天官.pdf": {
+      "title": "天官.pdf",
+      "category": "七政四余",
+      "content_length": 27,
+      "has_full_content": false
+    },
+    "七政四余/第16课 天官（2）.docx": {
+      "title": "第16课 天官（2）",
+      "category": "七政四余",
+      "content_length": 7382,
+      "has_full_content": true
+    },
+    "七政四余/第35课  健康（2）.docx": {
+      "title": "第35课  健康（2）",
+      "category": "七政四余",
+      "content_length": 6056,
+      "has_full_content": true
+    },
+    "七政四余/第2课 太阳.docx": {
+      "title": "第2课 太阳",
+      "category": "七政四余",
+      "content_length": 5065,
+      "has_full_content": true
+    },
+    "七政四余/第39课 看盘.docx": {
+      "title": "第39课 看盘",
+      "category": "七政四余",
+      "content_length": 7887,
+      "has_full_content": true
+    },
+    "七政四余/第27课 大限（3）.docx": {
+      "title": "第27课 大限（3）",
+      "category": "七政四余",
+      "content_length": 7667,
+      "has_full_content": true
+    },
+    "七政四余/第29课 流年（2）.docx": {
+      "title": "第29课 流年（2）",
+      "category": "七政四余",
+      "content_length": 7493,
+      "has_full_content": true
+    },
+    "七政四余/第19课 天官局 （壬癸）.docx": {
+      "title": "第19课 天官局 （壬癸）",
+      "category": "七政四余",
+      "content_length": 12008,
+      "has_full_content": true
+    },
+    "七政四余/第21课 虚实登籍论.docx": {
+      "title": "第21课 虚实登籍论",
+      "category": "七政四余",
+      "content_length": 8233,
+      "has_full_content": true
+    },
+    "七政四余/第8课 四余星 紫炁.docx": {
+      "title": "第8课 四余星 紫炁",
+      "category": "七政四余",
+      "content_length": 5736,
+      "has_full_content": true
+    },
+    "七政四余/第26课 大限（2）.docx": {
+      "title": "第26课 大限（2）",
+      "category": "七政四余",
+      "content_length": 12869,
+      "has_full_content": true
+    },
+    "七政四余/第1课 12宫.docx": {
+      "title": "第1课 12宫",
+      "category": "七政四余",
+      "content_length": 3137,
+      "has_full_content": true
+    },
+    "七政四余/第33课 子女.docx": {
+      "title": "第33课 子女",
+      "category": "七政四余",
+      "content_length": 8317,
+      "has_full_content": true
+    },
+    "七政四余/第28课 流年（1）.docx": {
+      "title": "第28课 流年（1）",
+      "category": "七政四余",
+      "content_length": 10417,
+      "has_full_content": true
+    },
+    "七政四余/第30课 小限 月限 情感.docx": {
+      "title": "第30课 小限 月限 情感",
+      "category": "七政四余",
+      "content_length": 6555,
+      "has_full_content": true
+    },
+    "七政四余/第20课 天地盘.docx": {
+      "title": "第20课 天地盘",
+      "category": "七政四余",
+      "content_length": 5513,
+      "has_full_content": true
+    },
+    "七政四余/第17课 天官局（甲乙丙丁）.docx": {
+      "title": "第17课 天官局（甲乙丙丁）",
+      "category": "七政四余",
+      "content_length": 9036,
+      "has_full_content": true
+    },
+    "七政四余/第6课：五星 木星 土星.docx": {
+      "title": "第6课：五星 木星 土星",
+      "category": "七政四余",
+      "content_length": 8339,
+      "has_full_content": true
+    },
+    "七政四余/第11课 四时论 金 水 日 月.docx": {
+      "title": "第11课 四时论 金 水 日 月",
+      "category": "七政四余",
+      "content_length": 6421,
+      "has_full_content": true
+    },
+    "七政四余/第25课 大限（1）.docx": {
+      "title": "第25课 大限（1）",
+      "category": "七政四余",
+      "content_length": 16703,
+      "has_full_content": true
+    },
+    "七政四余/第23课 解盘方法（2）.docx": {
+      "title": "第23课 解盘方法（2）",
+      "category": "七政四余",
+      "content_length": 8537,
+      "has_full_content": true
+    },
+    "七政四余/第34课 健康（1）.docx": {
+      "title": "第34课 健康（1）",
+      "category": "七政四余",
+      "content_length": 5703,
+      "has_full_content": true
+    },
+    "七政四余/第32课 情感（2）.docx": {
+      "title": "第32课 情感（2）",
+      "category": "七政四余",
+      "content_length": 5493,
+      "has_full_content": true
+    },
+    "七政四余/第4课 五星 水星 .docx": {
+      "title": "第4课 五星 水星 ",
+      "category": "七政四余",
+      "content_length": 9544,
+      "has_full_content": true
+    },
+    "七政四余/第15课（2） 加课.docx": {
+      "title": "第15课（2） 加课",
+      "category": "七政四余",
+      "content_length": 4686,
+      "has_full_content": true
+    },
+    "七政四余/第36课 合盘（1）.docx": {
+      "title": "第36课 合盘（1）",
+      "category": "七政四余",
+      "content_length": 8926,
+      "has_full_content": true
+    },
+    "七政四余/第7课 四余星 孛.docx": {
+      "title": "第7课 四余星 孛",
+      "category": "七政四余",
+      "content_length": 7714,
+      "has_full_content": true
+    },
+    "七政四余/第14课：28星宿.docx": {
+      "title": "第14课：28星宿",
+      "category": "七政四余",
+      "content_length": 4665,
+      "has_full_content": true
+    },
+    "七政四余/第3课 月亮.docx": {
+      "title": "第3课 月亮",
+      "category": "七政四余",
+      "content_length": 4406,
+      "has_full_content": true
+    },
+    "七政四余/第9课 余奴 罗睺 计都.docx": {
+      "title": "第9课 余奴 罗睺 计都",
+      "category": "七政四余",
+      "content_length": 5508,
+      "has_full_content": true
+    },
+    "七政四余/第13课 神煞（2）.docx": {
+      "title": "第13课 神煞（2）",
+      "category": "七政四余",
+      "content_length": 5761,
+      "has_full_content": true
+    },
+    "七政四余/第18课 天官局 （戊己庚辛）.docx": {
+      "title": "第18课 天官局 （戊己庚辛）",
+      "category": "七政四余",
+      "content_length": 8452,
+      "has_full_content": true
+    },
+    "七政四余/第31课 情感（1）.docx": {
+      "title": "第31课 情感（1）",
+      "category": "七政四余",
+      "content_length": 8422,
+      "has_full_content": true
+    },
+    "七政四余/第38课 化解.docx": {
+      "title": "第38课 化解",
+      "category": "七政四余",
+      "content_length": 3697,
+      "has_full_content": true
+    },
+    "紫微斗数 - 曲文/第三课.docx": {
+      "title": "第三课",
+      "category": "紫微斗数 - 曲文",
+      "content_length": 15046,
+      "has_full_content": true
+    },
+    "紫微斗数 - 曲文/第四课（2）四煞，地空地劫，禄存.docx": {
+      "title": "第四课（2）四煞，地空地劫，禄存",
+      "category": "紫微斗数 - 曲文",
+      "content_length": 11581,
+      "has_full_content": true
+    },
+    "紫微斗数 - 曲文/第四课（1）左右，魁钺，昌曲，天马.docx": {
+      "title": "第四课（1）左右，魁钺，昌曲，天马",
+      "category": "紫微斗数 - 曲文",
+      "content_length": 10767,
+      "has_full_content": true
+    },
+    "紫微斗数 - 曲文/第二课 （2）宫气强弱.docx": {
+      "title": "第二课 （2）宫气强弱",
+      "category": "紫微斗数 - 曲文",
+      "content_length": 5864,
+      "has_full_content": true
+    },
+    "紫微斗数 - 曲文/第三课（1）星体，紫微，天机.docx": {
+      "title": "第三课（1）星体，紫微，天机",
+      "category": "紫微斗数 - 曲文",
+      "content_length": 6067,
+      "has_full_content": true
+    },
+    "紫微斗数 - 曲文/空宫.docx": {
+      "title": "空宫",
+      "category": "紫微斗数 - 曲文",
+      "content_length": 3028,
+      "has_full_content": true
+    },
+    "紫微斗数 - 曲文/第四课（4）官贵吉星 鬼神星 小人星 特殊格局.docx": {
+      "title": "第四课（4）官贵吉星 鬼神星 小人星 特殊格局",
+      "category": "紫微斗数 - 曲文",
+      "content_length": 4394,
+      "has_full_content": true
+    },
+    "紫微斗数 - 曲文/第五课（1）四化 特殊格局.docx": {
+      "title": "第五课（1）四化 特殊格局",
+      "category": "紫微斗数 - 曲文",
+      "content_length": 19,
+      "has_full_content": true
+    },
+    "紫微斗数 - 曲文/第三课（3）：天府、太阴、贪狼、巨门.docx": {
+      "title": "第三课（3）：天府、太阴、贪狼、巨门",
+      "category": "紫微斗数 - 曲文",
+      "content_length": 13545,
+      "has_full_content": true
+    },
+    "紫微斗数 - 曲文/第四课（3）桃花星，修道星，空星，特殊格局.docx": {
+      "title": "第四课（3）桃花星，修道星，空星，特殊格局",
+      "category": "紫微斗数 - 曲文",
+      "content_length": 3096,
+      "has_full_content": true
+    },
+    "紫微斗数 - 曲文/第三课（2）太阳，武曲，天同星，廉贞星.docx": {
+      "title": "第三课（2）太阳，武曲，天同星，廉贞星",
+      "category": "紫微斗数 - 曲文",
+      "content_length": 11432,
+      "has_full_content": true
+    },
+    "紫微斗数 - 曲文/第二课 宫位职能.docx": {
+      "title": "第二课 宫位职能",
+      "category": "紫微斗数 - 曲文",
+      "content_length": 927,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第三课宫位含义.docx": {
+      "title": "第三课宫位含义",
+      "category": "紫微斗数 - 广微",
+      "content_length": 4964,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第十二课河洛2.docx": {
+      "title": "第十二课河洛2",
+      "category": "紫微斗数 - 广微",
+      "content_length": 5261,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第十五课 四化成象.docx": {
+      "title": "第十五课 四化成象",
+      "category": "紫微斗数 - 广微",
+      "content_length": 7688,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第九课 神煞.docx": {
+      "title": "第九课 神煞",
+      "category": "紫微斗数 - 广微",
+      "content_length": 2311,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第七课：星的理解.docx": {
+      "title": "第七课：星的理解",
+      "category": "紫微斗数 - 广微",
+      "content_length": 10,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第十六课 飞宫法则.docx": {
+      "title": "第十六课 飞宫法则",
+      "category": "紫微斗数 - 广微",
+      "content_length": 9,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第十三课 天干四化.docx": {
+      "title": "第十三课 天干四化",
+      "category": "紫微斗数 - 广微",
+      "content_length": 5509,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第二课：基本盘续，紫相，紫杀，紫独坐，紫破.docx": {
+      "title": "第二课：基本盘续，紫相，紫杀，紫独坐，紫破",
+      "category": "紫微斗数 - 广微",
+      "content_length": 8954,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第五课：星情.docx": {
+      "title": "第五课：星情",
+      "category": "紫微斗数 - 广微",
+      "content_length": 8507,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第十九课忌的用法2.docx": {
+      "title": "第十九课忌的用法2",
+      "category": "紫微斗数 - 广微",
+      "content_length": 352,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第十一课 河洛.docx": {
+      "title": "第十一课 河洛",
+      "category": "紫微斗数 - 广微",
+      "content_length": 2770,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第四课：命身宫，禄存，紫薇，天机.docx": {
+      "title": "第四课：命身宫，禄存，紫薇，天机",
+      "category": "紫微斗数 - 广微",
+      "content_length": 6799,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第六课：星情（续）.docx": {
+      "title": "第六课：星情（续）",
+      "category": "紫微斗数 - 广微",
+      "content_length": 9429,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第十四课 天干四化（2）.docx": {
+      "title": "第十四课 天干四化（2）",
+      "category": "紫微斗数 - 广微",
+      "content_length": 7578,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第一课：斗数基础与特点 紫府 紫紫贪.docx": {
+      "title": "第一课：斗数基础与特点 紫府 紫紫贪",
+      "category": "紫微斗数 - 广微",
+      "content_length": 4324,
+      "has_full_content": true
+    },
+    "紫微斗数 - 广微/第十七课 四化法则.docx": {
+      "title": "第十七课 四化法则",
+      "category": "紫微斗数 - 广微",
+      "content_length": 2309,
+      "has_full_content": true
+    }
+  },
+  "gene_mapping": {
+    "命理解读": {
+      "id": "gene_tongyao_命理解读",
+      "category": "innovate",
+      "signals_match": [
+        "本命盘解读",
+        "性格分析",
+        "运势分析"
+      ],
+      "strategy_steps": 5
+    },
+    "流年分析": {
+      "id": "gene_tongyao_流年分析",
+      "category": "optimize",
+      "signals_match": [
+        "流年运势",
+        "大限运势",
+        "行运分析"
+      ],
+      "strategy_steps": 5
+    },
+    "合盘分析": {
+      "id": "gene_tongyao_合盘分析",
+      "category": "innovate",
+      "signals_match": [
+        "合盘",
+        "配对",
+        "关系分析",
+        "夫妻盘"
+      ],
+      "strategy_steps": 5
+    },
+    "择日选择": {
+      "id": "gene_tongyao_择日选择",
+      "category": "optimize",
+      "signals_match": [
+        "择日",
+        "选日子",
+        "开业",
+        "结婚",
+        "搬家"
+      ],
+      "strategy_steps": 5
+    },
+    "化解建议": {
+      "id": "gene_tongyao_化解建议",
+      "category": "repair",
+      "signals_match": [
+        "化解",
+        "改运",
+        "风水调整",
+        "趋吉避凶"
+      ],
+      "strategy_steps": 4
+    }
+  }
+}

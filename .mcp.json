@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "qisi-knowledge": {
+      "command": "/Users/john/Desktop/moira-project/.venv/bin/python",
+      "args": ["/Users/john/Desktop/moira-project/knowledge-base/mcp_server.py"],
+      "cwd": "/Users/john/Desktop/moira-project/knowledge-base"
+    }
+  }
+}

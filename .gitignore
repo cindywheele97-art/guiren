@@ -1,0 +1,35 @@
+# OS/editor noise
+.DS_Store
+._*
+.idea/
+.vscode/
+
+# Local Codex/runtime state
+.codex/
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node dependencies and build output
+node_modules/
+dist/
+build/
+.next/
+
+# Local environment and database files
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+
+# Large source archives kept locally only
+*.zip

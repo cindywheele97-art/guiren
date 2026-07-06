@@ -1,0 +1,12 @@
+[theme]
+primaryColor = "#00f3ff"
+backgroundColor = "#050505"
+secondaryBackgroundColor = "#0a0a0a"
+textColor = "#c0c0c0"
+font = "monospace"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "created_at": "2026-02-26T03:48:22.175650",
+    "version": "1.0.0",
+    "description": "七四命理分析 Gene 策略库"
+  },
+  "genes": [
+    {
+      "type": "Gene",
+      "schema_version": "1.5.0",
+      "id": "gene_qisi_命理解读",
+      "category": "innovate",
+      "signals_match": [
+        "本命盘解读",
+        "性格分析",
+        "运势分析"
+      ],
+      "summary": "七四命理分析：命理解读",
+      "preconditions": [
+        "用户已提供出生信息（时间、地点）",
+        "已选择分析类型（本命/流年/合盘等）"
+      ],
+      "strategy": [
+        "1. 接收用户出生信息（时间、地点）",
+        "2. 排盘计算（七政四余或紫微斗数）",
+        "3. 检索相关课程知识",
+        "4. 按宫位/星体/四化维度分析",
+        "5. 生成结构化解读"
+      ],
+      "constraints": {
+        "max_files": 1,
+        "forbidden_paths": []
+      },
+      "validation": [],
+      "knowledge_sources": [
+        "七政四余/解盘方法",
+        "紫微斗数/基础概念",
+        "紫微斗数/星体系统"
+      ]
+    },
+    {
+      "type": "Gene",
+      "schema_version": "1.5.0",
+      "id": "gene_qisi_流年分析",
+      "category": "optimize",
+      "signals_match": [
+        "流年运势",
+        "大限运势",
+        "行运分析"
+      ],
+      "summary": "七四命理分析：流年分析",
+      "preconditions": [
+        "用户已提供出生信息（时间、地点）",
+        "已选择分析类型（本命/流年/合盘等）"
+      ],
+      "strategy": [
+        "1. 接收本命盘和流年信息",
+        "2. 计算流年星体位置",
+        "3. 分析流年与本命互动",
+        "4. 检索大限/流年课程知识",
+        "5. 生成流年运势报告"
+      ],
+      "constraints": {
+        "max_files": 1,
+        "forbidden_paths": []
+      },
+      "validation": [],
+      "knowledge_sources": [
+        "七政四余/大限",
+        "七政四余/流年",
+        "紫微斗数/应用专题/行运"
+      ]
+    },
+    {
+      "type": "Gene",
+      "schema_version": "1.5.0",
+      "id": "gene_qisi_合盘分析",
+      "category": "innovate",
+      "signals_match": [
+        "合盘",
+        "配对",
+        "关系分析",
+        "夫妻盘"
+      ],
+      "summary": "七四命理分析：合盘分析",
+      "preconditions": [
+        "用户已提供出生信息（时间、地点）",
+        "已选择分析类型（本命/流年/合盘等）"
+      ],
+      "strategy": [
+        "1. 接收双方出生信息",
+        "2. 分别排盘",
+        "3. 分析双方星体互动",
+        "4. 检索合盘课程知识",
+        "5. 生成关系分析报告"
+      ],
+      "constraints": {
+        "max_files": 1,
+        "forbidden_paths": []
+      },
+      "validation": [],
+      "knowledge_sources": [
+        "七政四余/合盘",
+        "紫微斗数/应用专题/感情"
+      ]
+    },
+    {
+      "type": "Gene",
+      "schema_version": "1.5.0",
+      "id": "gene_qisi_择日选择",
+      "category": "optimize",
+      "signals_match": [
+        "择日",
+        "选日子",
+        "开业",
+        "结婚",
+        "搬家"
+      ],
+      "summary": "七四命理分析：择日选择",
+      "preconditions": [
+        "用户已提供出生信息（时间、地点）",
+        "已选择分析类型（本命/流年/合盘等）"
+      ],
+      "strategy": [
+        "1. 接收事件类型和地点",
+        "2. 计算候选日期的天星位置",
+        "3. 筛选吉日",
+        "4. 检索择日课程知识",
+        "5. 输出最佳日期建议"
+      ],
+      "constraints": {
+        "max_files": 1,
+        "forbidden_paths": []
+      },
+      "validation": [],
+      "knowledge_sources": [
+        "七政四余/天地盘",
+        "天星择日"
+      ]
+    },
+    {
+      "type": "Gene",
+      "schema_version": "1.5.0",
+      "id": "gene_qisi_化解建议",
+      "category": "repair",
+      "signals_match": [
+        "化解",
+        "改运",
+        "风水调整",
+        "趋吉避凶"
+      ],
+      "summary": "七四命理分析：化解建议",
+      "preconditions": [
+        "用户已提供出生信息（时间、地点）",
+        "已选择分析类型（本命/流年/合盘等）"
+      ],
+      "strategy": [
+        "1. 分析问题盘局",
+        "2. 识别凶煞位置",
+        "3. 检索化解课程知识",
+        "4. 生成化解方案"
+      ],
+      "constraints": {
+        "max_files": 1,
+        "forbidden_paths": []
+      },
+      "validation": [],
+      "knowledge_sources": [
+        "七政四余/化解",
+        "七政四余/神煞系统"
+      ]
+    }
+  ]
+}
